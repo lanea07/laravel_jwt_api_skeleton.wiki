@@ -6,16 +6,39 @@
 
 ## Content
 
-### ResponseFormatter
-Methods:
+### ApiResourceFormatter
+
 ```php
 /**
  * @param mixed $data Payload to send to frontend
  * @param string $message Message to send to frontend
- * @param HttpStatusCodes $httpCode Http status code
- * @param bool $resetJWT Indicates if JWT must be refreshed and submitted to frontend. All JWT tokens are stored in cookies.
- * @param ?Cookie $cookie If needed, a Cookie instance can be submitted in the response.
- * 
+ * @param bool $resetJWT Whether to regenerate and send JWT as cookie
+ * @param ?Cookie $cookie Optional cookie to include
+ * @param int $statusCode HTTP status code
+ *
+ * @return JsonResponse
+ */
+public function formatResponse(
+    mixed $data = [],
+    string $message = '',
+    bool $resetJWT = false,
+    ?Cookie $cookie = null,
+    int $statusCode = 200
+): JsonResponse;
+```
+
+Defines a customizable strategy for formatting API response output.
+
+### ResponseFormatter
+
+```php
+/**
+ * @param mixed $data Payload to send to frontend
+ * @param string $message Message to send to frontend
+ * @param HttpStatusCodes $httpCode HTTP status code
+ * @param bool $resetJWT Indicates if JWT must be refreshed and sent to frontend
+ * @param ?Cookie $cookie Optional cookie instance to append to the response
+ *
  * @return JsonResource
  */
 public function sendResponse(
@@ -23,7 +46,8 @@ public function sendResponse(
     string $message = '',
     HttpStatusCodes $httpCode = HttpStatusCodes::OK_200,
     bool $resetJWT = false,
-    Cookie $cookie = null
+    ?Cookie $cookie = null
 ): JsonResource;
 ```
-The ResponseFormatter defines a default contract with a single method, which is the default for the API response.
+
+The `ResponseFormatter` interface defines a contract for formatting consistent API responses across the app.

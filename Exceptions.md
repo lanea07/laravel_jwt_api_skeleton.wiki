@@ -1,5 +1,5 @@
 ## Path
-- app\Exceptions
+- app/Exceptions
 
 ## Namespace
 - App\Exceptions
@@ -7,4 +7,13 @@
 ## Content
 
 ### ForbiddenActionException
-Thrown from the ValidatesPermissions Trait whenever a user permission can't be validated.
+
+```php
+class ForbiddenActionException extends HttpException {
+    public function __construct(string $message = 'Forbidden') {
+        parent::__construct(HttpStatus::FORBIDDEN_403->value, $message);
+    }
+}
+```
+
+Thrown when a route's permission check fails (used in [[Traits]] middleware).

@@ -1,0 +1,23 @@
+## Path
+- app/Traits
+
+## Namespace
+- App\Traits
+
+## Content
+
+### ValidatesPermissions
+
+```php
+/**
+ * Validates user permissions against the provided list.
+ *
+ * @param array $permissions IDs of required permissions
+ * @param bool $endSession Whether to throw an exception if validation fails
+ *
+ * @return array Matching permission IDs
+ *
+ * @throws ForbiddenActionException
+ */
+public static function hasPermissions(array $permissions, bool $endSession = false)
+```

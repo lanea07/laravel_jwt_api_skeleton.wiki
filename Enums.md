@@ -1,5 +1,5 @@
 ## Path
-- app\Enums
+- app/Enums
 
 ## Namespace
 - App\Enums
@@ -7,4 +7,11 @@
 ## Content
 
 ### HttpStatusCodes
-Contains all common http status codes. Provides standard enumeration for use in API responses.
+
+```php
+enum HttpStatusCodes: int {
+    { ... }
+}
+```
+
+An enum of HTTP status codes to enforce strict typing and avoid magic numbers.
