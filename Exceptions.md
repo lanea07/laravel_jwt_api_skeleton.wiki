@@ -16,4 +16,4 @@ class ForbiddenActionException extends HttpException {
 }
 ```
 
-Thrown when a route's permission check fails (used in [[Traits]] middleware).
+Thrown when a route's permission check fails (used in [Traits](Traits#validatespermissions) middleware).
