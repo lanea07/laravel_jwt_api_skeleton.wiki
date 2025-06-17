@@ -21,4 +21,4 @@
  */
 public static function hasPermissions(array $permissions, bool $endSession = false)
 ```
-Trait uses <a href="https://spatie.be/docs/laravel-permission/v6/introduction" target="_blank" rel="noopener noreferrer">`Spatie/laravel-permission`</a> package, so make sure the package is installed and configured.
+Trait uses <a href="https://spatie.be/docs/laravel-permission/v6/introduction" target="_blank">`Spatie/laravel-permission`</a> package, so make sure the package is installed and configured.
