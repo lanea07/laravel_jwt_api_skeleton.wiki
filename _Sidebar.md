@@ -3,7 +3,7 @@
 - [Home](Home)
 
 <hr>
-
+## Core Components
 - [Contracts](Contracts)
 - [Enums](Enums)
 - [Exceptions](Exceptions)
@@ -11,3 +11,5 @@
 - [Providers](Providers)
 - [Resources](Resources)
 - [Traits](Traits)
+
+## Important Notes
