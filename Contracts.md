@@ -29,6 +29,7 @@ public function formatResponse(
 
 Defines a customizable strategy for formatting API response output.
 
+
 ### ResponseFormatter
 
 ```php

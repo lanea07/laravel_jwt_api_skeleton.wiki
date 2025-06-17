@@ -14,4 +14,4 @@ enum HttpStatusCodes: int {
 }
 ```
 
-An enum of HTTP status codes to enforce strict typing and avoid magic numbers.
+An enum of common HTTP status codes to enforce strict typing and avoid magic numbers.

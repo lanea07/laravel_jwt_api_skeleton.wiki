@@ -27,7 +27,7 @@ public function formatResponse(
 ): JsonResponse;
 ```
 
-Default implementation of `ApiResourceFormatter` using Laravel's `JsonResponse`.
+Default implementation of [`ApiResourceFormatter`](Contracts#ApiResourceFormatter) using Laravel's `JsonResponse`.
 
 
 ### DefaultResponseResource
@@ -37,4 +37,4 @@ public function toArray(Request $request): array;
 public function withResponse($request, $response): void;
 ```
 
-A resource wrapper used to attach standard metadata (`message`, `data`) and set status codes or cookies in the response.
+A resource wrapper used to attach standard metadata (`message`, `data`) and set status codes or cookies in the response. Methods [`toArray()`](https://laravel.com/docs/12.x/eloquent-resources#writing-resources) and [`withResponse()`](https://laravel.com/docs/12.x/eloquent-resources#resource-responses) are explained in Laravel's Resources documentation.

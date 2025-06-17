@@ -21,3 +21,4 @@
  */
 public static function hasPermissions(array $permissions, bool $endSession = false)
 ```
+Trait uses [`Spatie/laravel-permission`](https://spatie.be/docs/laravel-permission/v6/introduction) package, so make sure the package is installed and configured.
