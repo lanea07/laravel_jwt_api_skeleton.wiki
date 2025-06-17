@@ -37,4 +37,4 @@ public function toArray(Request $request): array;
 public function withResponse($request, $response): void;
 ```
 
-A resource wrapper used to attach standard metadata (`message`, `data`) and set status codes or cookies in the response. Methods [`toArray()`](https://laravel.com/docs/12.x/eloquent-resources#writing-resources) and [`withResponse()`](https://laravel.com/docs/12.x/eloquent-resources#resource-responses) are explained in Laravel's Resources documentation.
+A resource wrapper used to attach standard metadata (`message`, `data`) and set status codes or cookies in the response. Methods [`toArray()`](https://laravel.com/docs/12.x/eloquent-resources#writing-resources){:target="_blank"} and [`withResponse()`](https://laravel.com/docs/12.x/eloquent-resources#resource-responses){:target="_blank"} are explained in Laravel's Resources documentation.
