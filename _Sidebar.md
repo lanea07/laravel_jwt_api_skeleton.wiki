@@ -15,3 +15,5 @@
 - [Traits](Traits)
 
 ## Important Notes
+
+- [Remove Registration Feature](Important-Notes#remove-registration-feature)
