@@ -53,10 +53,15 @@ A RESTful API application built with Laravel, designed for secure, token-based u
    ```sh
    php artisan migrate
    ```
-5. **Start the server**
+5. **Generate JWT Secret**
+   ```sh
+   php artisan jwt:secret
+   ```
+6. **Start the server**
    ```sh
    php artisan serve
    ```
+7. **Generate all your custom .env variables**
 
 ## Authentication
 
