@@ -17,4 +17,4 @@
 ## Important Notes
 
 - [Remove Registration Feature](Important-Notes#remove-registration-feature)
-- [Remove Profile Update Feature](Important-Notes##remove-profile-update-feature)
+- [Remove Profile Update Feature](Important-Notes#remove-profile-update-feature)
