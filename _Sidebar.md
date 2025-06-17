@@ -3,7 +3,9 @@
 - [Home](Home)
 
 <hr>
+
 ## Core Components
+
 - [Contracts](Contracts)
 - [Enums](Enums)
 - [Exceptions](Exceptions)
