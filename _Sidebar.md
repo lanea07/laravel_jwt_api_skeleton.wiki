@@ -13,7 +13,6 @@
 - [Factories](Factories)
 - [Middlewares](Middlewares)
 - [Providers](Providers)
-- [Resources](Resources)
 - [Services](Services)
 - [Traits](Traits)
 
