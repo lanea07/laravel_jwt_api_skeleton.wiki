@@ -10,10 +10,11 @@
 
 ```php
 class ApiResponse extends Facade {
+    
     protected static function getFacadeAccessor(): string {
-        return ApiResourceFormatter::class;
+        return ApiResponseContract::class;
     }
 }
 ```
 
-Facade that resolves to the `ApiResourceFormatter` via Laravel’s service container.
+Facade that resolves to the [`ApiResponseContract`](Contracts#apiresponsecontract) via Laravel’s service container.

@@ -8,4 +8,4 @@
 
 ### ForbiddenActionException
 
-Thrown when a route's permission check fails (used in [`Traits`](Traits#validatespermissions) middleware).
+Thrown when a route's permission check fails (used in [`ValidateActions`](Middlewares#ValidateActions) middleware).
