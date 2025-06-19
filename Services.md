@@ -26,9 +26,9 @@ class ApiV2ResponseService implements ApiResponseContract {
 
 The v2 API response service is the responsible of building a standard response across the entire app as long as the [`ApiResponse`](Facades#ApiResponse) facade is used to send responses and the v2 version is specified in the request url.
 
-## IMPORTANT
+#### IMPORTANT
 
-Note that every response service handles the `$resetJWT` parameter to generate a new cookie with a regenerated jwt token as part of the security of the app. If you plan to create new services to provide even more response formats, please make sure to add this feature in your service.
+Note that every ApiV1ResponseService and ApiV2ResponseService response service handles the `$resetJWT` parameter to generate a new cookie with a regenerated jwt token as part of the security of the app. If you plan to create new services to provide even more response formats, please make sure to add this feature in your service.
 
 > v1 example
 
@@ -55,5 +55,78 @@ public function sendResponse(mixed $data = [], string $message = '', HttpStatusC
     }
 
     return $response;
+}
+```
+
+
+### TempTableService
+
+```php
+class TempTableService {
+    
+    protected string $tableName;
+    protected Builder $builder;
+
+    public function create(string $tableName, string|array $schema): static
+
+    protected function buildSchemaFromArray(array $schema): string
+
+    public function insert(array $data): static
+
+    public function update(array $where, array $data): static
+
+    public function delete(array $where): static
+
+    public function truncate(): static
+
+    public function drop(): static
+
+    public function get(): \Illuminate\Support\Collection
+
+    public function first(): ?object
+
+    public function exists(): bool
+
+    public function count(): int
+
+    public function query(): Builder
+
+    public function reset(): static
+
+    public function join(string $table, \Closure|string $first, ?string $operator = null, ?string $second = null, string $type = 'inner', bool $where = false): static
+
+    public function leftJoin(string $table, string|\Closure $first, ?string $operator = null, ?string $second = null): static
+
+    public function rightJoin(string $table, string|\Closure $first, ?string $operator = null, ?string $second = null): static
+
+    public function crossJoin(string $table, ?string $first = null, ?string $second = null): static
+
+    public function __call(string $method, array $arguments): mixed
+}
+
+```
+<br>
+Utility Service that provides a QueryBuilder-like approach to creating temporary tables for single request use. In DefaultController we provided an example of how to create and use temporary tables with a join to users table.
+
+#### Example
+```php
+public function tempTableExample() {
+    $result = TempTable::create('temp_table', [
+        new TempTableColumn(
+            name: 'id',
+            type: 'int',
+            options: 'NOT NULL AUTO_INCREMENT PRIMARY KEY'
+        ),
+    ])
+        ->insert([
+            ['id' => 1],
+            ['id' => 2],
+            ['id' => 3],
+        ])
+        ->select('t.id', 'u.id', 'u.name')
+        ->from('temp_table as t')
+        ->join('users as u', 't.id', '=', 'u.id')
+        ->get();
+    return ApiResponse::sendResponse($result);
 }
 ```

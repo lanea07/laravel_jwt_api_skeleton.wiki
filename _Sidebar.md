@@ -7,6 +7,7 @@
 
 ## Core Components
 
+- [Constructor Objects](Constructor-Objects)
 - [Contracts](Contracts)
 - [Enums](Enums)
 - [Exceptions](Exceptions)
