@@ -1,3 +1,7 @@
+## Requesting information
+
+Maker sure all requests to the app contains the header `Accept: application/json` for a proper JSON response.
+
 ## Remove Registration Feature
 
 For an entirely secure removal of the feature, remove the following:

@@ -1,6 +1,7 @@
 ## Content
 
 - [Home](Home)
+- [Getting Started](Getting-Started)
 
 <hr>
 
