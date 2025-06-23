@@ -15,7 +15,7 @@ Middleware responsible of validating JWT token prior to any interaction. Rejects
 Intercepts language parameter in the url and prepares the app to handle the localization acordingly. Defaults to `config('app.fallback_locale')` if supplied language in url is not configured.
 
 Example:
-> {{app_url}}/api/v1/`en`/login
+> {{app_url}}/api/login?**lang=es**
 
 ### ValidateActions
 
@@ -24,6 +24,9 @@ Using the `Spatie/laravel-permission` package, this middleware checks the user p
 ### ValidateApiVersion
 
 Reads every requests' url in search for the `{version}` parameter and compares against a given API versions list. If the API is not allowed it rejects the request.
+
+Example:
+> {{app_url}}/api/login?**version=v1**
 
 ```json
 {
