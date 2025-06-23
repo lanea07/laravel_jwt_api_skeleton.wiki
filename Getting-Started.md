@@ -16,8 +16,7 @@
    DB_DATABASE=
    DB_USERNAME=
    DB_PASSWORD=
-   AUTH_GUARD=
-   AUTH_PASSWORD_BROKER=
+   AUTH_GUARD="api"
    ```
 4. Generate App key
    ```sh
