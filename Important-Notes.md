@@ -13,7 +13,7 @@ From routes\api.php
 Route::post('/register', [AuthController::class, 'register']);
 ```
 
-From app\Http\Controllers\Auth\AuthController.php
+From app\Framework\Controllers\AuthController.php
 
 ```php
 ❌ remove this function...
@@ -31,7 +31,7 @@ From routes\api.php
 Route::put('/user', [AuthController::class, 'updateUser'])->defaults('permissions', [1, 100]);
 ```
 
-From app\Http\Controllers\Auth\AuthController.php
+From app\Framework\Controllers\AuthController.php
 
 ```php
 ❌ remove this function...

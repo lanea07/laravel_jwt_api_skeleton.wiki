@@ -1,8 +1,8 @@
 ## Path
-- app/Facades
+- app/Framework/Facades
 
 ## Namespace
-- App\Facades
+- App\Framework\Facades
 
 ## Content
 

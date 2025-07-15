@@ -1,8 +1,8 @@
 ## Path
-- app/Enums
+- app/Framework/Enums
 
 ## Namespace
-- App\Enums
+- App\Framework\Enums
 
 ## Content
 

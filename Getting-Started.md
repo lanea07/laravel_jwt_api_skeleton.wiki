@@ -1,5 +1,29 @@
 ## Getting Started
 
+### Framework Architecture
+
+This Laravel JWT API skeleton features a **modular Framework architecture** where all reusable API components are organized in the `app/Framework/` directory. This structure promotes:
+
+- **Modularity**: Clean separation between framework and business logic
+- **Reusability**: Framework components can be easily shared across projects
+- **Maintainability**: Centralized location for core API functionality
+- **Scalability**: Easy to extend and customize for different projects
+
+The Framework includes:
+- **Contracts**: Service interfaces and API response contracts
+- **Controllers**: Framework-level controllers (AuthController)
+- **Enums**: Response codes, HTTP status codes, and other constants
+- **Exceptions**: Custom exception handling
+- **Facades**: Easy access to framework services
+- **Factories**: Object creation patterns
+- **Middleware**: Authentication and validation middleware
+- **Providers**: Service registration and bootstrapping
+- **Services**: Core business logic (response formatting, temp tables, etc.)
+- **Traits**: Reusable functionality (permission validation)
+- **ValueObjects**: Immutable data structures
+
+### Setup Instructions
+
 1. **Clone the repository**
 2. **Install dependencies**
    ```sh

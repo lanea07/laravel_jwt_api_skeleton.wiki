@@ -5,10 +5,11 @@
 
 <hr>
 
-## Core Components
+## Framework Components
 
 - [Constructor Objects](Constructor-Objects)
 - [Contracts](Contracts)
+- [Controllers](Controllers)
 - [Enums](Enums)
 - [Exceptions](Exceptions)
 - [Facades](Facades)
@@ -17,6 +18,7 @@
 - [Providers](Providers)
 - [Services](Services)
 - [Traits](Traits)
+- [ValueObjects](Constructor-Objects)
 
 ## Important Notes
 

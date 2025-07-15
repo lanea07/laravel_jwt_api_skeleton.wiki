@@ -1,8 +1,8 @@
 ## Path
-- app/Traits
+- app/Framework/Traits
 
 ## Namespace
-- App\Traits
+- App\Framework\Traits
 
 ## Content
 

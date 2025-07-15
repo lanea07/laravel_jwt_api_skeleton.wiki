@@ -1,8 +1,8 @@
 ## Path
-- app/Factories
+- app/Framework/Factories
 
 ## Namespace
-- App\Factories
+- App\Framework\Factories
 
 ## Content
 

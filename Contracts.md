@@ -1,8 +1,8 @@
 ## Path
-- app\Contracts
+- app/Framework/Contracts
 
 ## Namespace
-- App\Contracts
+- App\Framework\Contracts
 
 ## Content
 

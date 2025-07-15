@@ -1,8 +1,8 @@
 ## Path
-- app/Services
+- app/Framework/Services
 
 ## Namespace
-- App\Services
+- App\Framework\Services
 
 ## Content
 
@@ -130,3 +130,19 @@ public function tempTableExample() {
     return ApiResponse::sendResponse($result);
 }
 ```
+
+### ApiResponseFormatterService
+
+```php
+class ApiResponseFormatterService {
+    public function formatResponse(mixed $data = [], string $message = '', HttpStatusCodes $httpCode = HttpStatusCodes::OK_200, bool $resetJWT = false, ?Cookie $cookie = null): JsonResponse
+    
+    public function isApiRequest(Request $request): bool
+    
+    public function mapStatusCodeToEnum(int $statusCode): HttpStatusCodes
+}
+```
+
+The ApiResponseFormatterService is a shared service used by both API response services (v1 and v2) to provide consistent response formatting across different API versions. It centralizes common response handling logic including JWT token regeneration, cookie management, and status code mapping.
+
+This service is also used by the Framework's UnhandledExceptions class to ensure consistent error response formatting.

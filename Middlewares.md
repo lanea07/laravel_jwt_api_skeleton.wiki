@@ -1,14 +1,18 @@
 ## Path
-- app/Http/Middleware
+- app/Framework/Middleware
 
 ## Namespace
-- App\Http\Middleware
+- App\Framework\Middleware
 
 ## Content
 
+### FormatApiResponse
+
+Middleware that automatically formats all API responses to ensure consistency across the application. Applied to all API routes by default.
+
 ### JwtMiddleware
 
-Middleware responsible of validating JWT token prior to any interaction. Rejects requests invalid tokens.
+Middleware responsible of validating JWT token prior to any interaction. Rejects requests with invalid tokens.
 
 ### SetLocale
 

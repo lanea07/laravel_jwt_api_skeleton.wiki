@@ -1,8 +1,8 @@
 ## Path
-- app/ValueObjects
+- app/Framework/ValueObjects
 
 ## Namespace
-- App\ValueObjects
+- App\Framework\ValueObjects
 
 ## Content
 
